@@ -188,6 +188,11 @@ export default {
         config = this.handleErrors("⚠️ Error loading configuration", error);
       }
       this.config = merge(defaults, config);
+
+      if (!Array.isArray(this.config.links)) {
+        this.config.links = [];
+      }
+
       this.services = this.config.services;
 
       document.title =
