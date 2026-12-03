@@ -28,6 +28,7 @@
       </section>
 
       <Navbar
+        v-if="config.navbar"
         :open="showMenu"
         :links="config.links"
         @navbar-toggle="showMenu = !showMenu"
