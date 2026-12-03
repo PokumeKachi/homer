@@ -32,6 +32,7 @@
         :open="showMenu"
         :links="config.links"
         @navbar-toggle="showMenu = !showMenu"
+        @navbar-close="showMenu = false"
       >
         <DarkMode
           :default-value="config.defaults.colorTheme"
